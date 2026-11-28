@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>Di Xu</title>
+<link href="https://dixu.org/blog/"/><link rel="self" href="https://dixu.org/blog/atom.xml"/>
+<id>https://dixu.org/blog/</id><author><name>Di Xu</name></author>
+<updated>2026-11-28T00:00:00Z</updated>
+<entry>
+<title type="html"><![CDATA[The importance of writing]]></title>
+<link href="https://dixu.org/blog/importance-of-writing/"/>
+<id>https://dixu.org/blog/importance-of-writing/</id>
+<updated>2026-11-28T00:00:00Z</updated>
+<content type="html"><![CDATA[<p>I learned the importance of writing
+long ago, from the book <em>Joel on Software</em>, when I was still in
+college. That’s when I started writing a blog, but after I got married
+and had a kid, it was paused for a long time.</p>
+<p>Then the AI era arrived. At first I was very pessimistic about
+content creation: I thought AI would create almost all content, and
+nobody would create anything anymore.</p>
+<p>But later I heard a quote in an interview: “I delegate almost
+everything to AI: coding, testing, emailing. But not writing. I’ll never
+delegate writing to AI.” That struck a chord with me.</p>
+<p>I’m also lucky to have found some time to reflect on my past, and I
+realized it would be a good idea to pick up writing again. It forces me
+to think clearly and gives my influence leverage, which is exactly what
+<em>Joel on Software</em> taught me.</p>]]></content>
+</entry>
+</feed>
