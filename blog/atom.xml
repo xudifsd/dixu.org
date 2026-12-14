@@ -3,7 +3,110 @@
 <title>Di Xu</title>
 <link href="https://dixu.org/blog/"/><link rel="self" href="https://dixu.org/blog/atom.xml"/>
 <id>https://dixu.org/blog/</id><author><name>Di Xu</name></author>
-<updated>2026-11-28T00:00:00Z</updated>
+<updated>2026-12-14T00:00:00Z</updated>
+<entry>
+<title type="html"><![CDATA[Staff software engineer]]></title>
+<link href="https://dixu.org/blog/staff-software-engineer/"/>
+<id>https://dixu.org/blog/staff-software-engineer/</id>
+<updated>2026-12-14T00:00:00Z</updated>
+<content type="html"><![CDATA[<p>I’ve been a staff engineer for more
+than two years.</p>
+<p>Before staff, my career was pretty smooth and easy. I’ve always been
+passionate about programming, and since high school I’ve taught myself a
+lot about programming and the tech industry. I’m pretty proud of that.
+In retrospect, this is pretty much all you need in the tech industry
+before staff. Junior and senior engineers are only expected to execute
+well: implement a service to spec, with good performance. To do that
+well, you don’t need to care much about things like industry trends, how
+others solve the same problem, or what the business metrics are; those
+are usually out of scope. And that is basically how I operated before
+staff.</p>
+<h2 id="promotion">Promotion</h2>
+<p><em>The</em> project that I believe led to my promotion to staff was
+not the kind of work I’d done before: well-scoped, well-defined, and
+finishable within a week, a month or at most a quarter.</p>
+<p>It all started with a very vague ask: the content ingestion APIs were
+hard to maintain, and we needed to replace them with a modern streaming
+pipeline. I didn’t even know our team owned those APIs. The first step
+was a meeting with their main user. My manager and I proposed a
+migration to them, but after several rounds of meetings they still
+weren’t on board with the idea, and they escalated it to their
+partner-level manager. They were finally convinced after I offered an
+adapter layer to ease their migration effort. The discussion alone took
+a month. As you can imagine, I never expected it to take this long or to
+involve so much back-and-forth. Once the general direction was decided,
+I worked closely with colleagues on the partner team, again unlike my
+previous projects, where I usually collaborated only within my own team.
+Implementation took two months because the partner team raised some
+peculiar requirements in the middle of development. After that, I spent
+six months chasing every user team to migrate. At the time, the whole
+project was driving me crazy, and I kept thinking I’d never finish
+it.</p>
+<p>Looking back with more experience, I can see that this project had
+many traits of a staff-level project:</p>
+<ul>
+<li>Vague, with a large blast radius</li>
+<li>Heavy on alignment and communication</li>
+<li>Lots of cross-team collaboration</li>
+<li>You need influence without authority to push it forward</li>
+</ul>
+<p>In retrospect, here are a few things I could have done better:</p>
+<ul>
+<li>The partner team pushed back at first because they had little
+incentive to change. We should have proposed a change that benefited
+everyone.</li>
+<li>Almost every project involves a migration, whether you’re creating a
+new interface or retiring or refactoring an old one. Plan for it up
+front and proactively reduce other teams’ migration effort.</li>
+</ul>
+<h2 id="interview">Interview</h2>
+<p>Looking for a staff-level job also taught me a lot about the level.
+After staying at one job for a long time, I was surprised by how much I
+improved while preparing for interviews. Your day-to-day job usually
+doesn’t require you to actively learn much, but preparing for interviews
+forces you to reflect and learn new things.</p>
+<p>Staff interviews focus much more on system design, reasoning about
+trade-offs, familiarity with various techniques and systems, and, most
+importantly, leadership.</p>
+<p>Before I was promoted to staff, I received a really useful piece of
+feedback: “Try to learn what other companies solving the same problem at
+hand”. To prepare for interviews, I took some time to review my past
+projects and learn how other companies solve the same problems. When I
+connected all the projects I’d done, I finally had an epiphany: I had
+been building a feature store the whole time. On the job, almost
+everyone is busy finishing the projects at hand without thinking about
+the bigger picture. That’s when I understood the value of that feedback:
+it was telling me to look for the bigger picture and the trends in the
+industry, not just focus on the details. That was the moment I really
+saw the difference between focusing on low-level details and on the
+high-level picture.</p>
+<p>Once I saw the bigger picture, I could tell which designs were great
+and which were merely good. I could also propose better designs that
+would benefit everyone, though they had a larger blast radius and would
+be harder and take longer to finish.</p>
+<h2 id="responsibilities">Responsibilities</h2>
+<p>There are already numerous books about staff-level software
+engineering. Read them and you’ll get a better sense of how the job
+works. Here are a few responsibilities I think are important.</p>
+<h3 id="inventing-work">Inventing work</h3>
+<p>There is a very interesting <a
+href="https://sujithjay.com/inventing-work">blog post</a> about
+inventing work. I like it because it describes a mindset that staff
+engineers should have: not just finishing your daily work, but actively
+seeking opportunities to improve the system. This is part of your
+responsibilities.</p>
+<h3 id="larger-impact-surface-but-smaller-coordination-surface">Larger
+impact surface but smaller coordination surface</h3>
+<p>When we talk about scale, a software engineer’s first instinct is
+usually to think of time complexity, QPS or data volume. But we should
+also pay attention to the blast radius of our work: how many teams or
+people need to migrate after our work is done, and how to lower their
+migration effort. This is usually not a concern for junior or senior
+engineers.</p>
+<p>When designing a solution, be aware of the migration effort it
+requires and actively reduce it. This not only makes the whole project
+go more smoothly but also makes your life easier.</p>]]></content>
+</entry>
 <entry>
 <title type="html"><![CDATA[The importance of writing]]></title>
 <link href="https://dixu.org/blog/importance-of-writing/"/>
